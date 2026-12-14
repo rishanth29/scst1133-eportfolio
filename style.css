@@ -100,119 +100,43 @@ a {
 .btn-link:hover {
   opacity: 0.9;
 }
-.gta-scenes {
-  background: #12151e;
-  color: #f8fafc;
-  border-radius: 10px;
-  border: 1px solid #262c3d;
-}
-
-.scene-intro {
-  margin-bottom: 20px;
-  padding-bottom: 12px;
-  border-bottom: 2px solid #ff2a85;
-}
-
-.scene-label {
-  margin: 0 0 4px;
-  color: #00e5ff;
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.scene-intro h2 {
+/* GTA Sunset Skyline Background */
+body {
   margin: 0;
-  color: #ffffff;
+  min-height: 100vh;
+  color: #f8fafc;
+  background-color: #141026;
+  background-image:
+    /* Subtle golden sun glow near the horizon */
+    radial-gradient(circle at 50% 34%, rgba(255, 214, 102, 0.45) 0%, rgba(255, 110, 90, 0.18) 22%, transparent 45%),
+    /* Main GTA sunset sky to dark twilight city/water base */
+    linear-gradient(
+      180deg,
+      #2a1b5e 0%,
+      #6a2c70 18%,
+      #c83e6b 34%,
+      #f2784b 46%,
+      #2d1b4e 64%,
+      #141329 82%,
+      #0c0d1a 100%
+    );
+  background-attachment: fixed;
 }
 
-.scene-row {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 20px;
-  align-items: start;
+/* Keep cards readable over the colorful sunset background */
+section,
+header,
+footer {
+  background: rgba(16, 17, 34, 0.82);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #f8fafc;
 }
 
-.scene-card {
-  background: #191e2b;
-  padding: 20px;
-  border-radius: 8px;
-  border: 1px solid #2b3246;
+a {
+  color: #ff7eb6;
 }
 
-.scene-card--cyan {
-  border-top: 4px solid #00e5ff;
-}
-
-.scene-card--pink {
-  border-top: 4px solid #ff2a85;
-}
-
-.scene-tag {
-  display: inline-block;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #00e5ff;
-  margin-bottom: 12px;
-}
-
-.scene-card--pink .scene-tag {
-  color: #ff2a85;
-}
-
-.scene-photo {
-  width: 140px;
-  height: 165px;
-  object-fit: cover;
-  object-position: top;
-  border-radius: 6px;
-  border: 2px solid #00e5ff;
-  display: block;
-  margin-bottom: 14px;
-}
-
-.scene-card h3 {
-  margin: 0 0 6px;
-  color: #ffffff;
-  font-size: 1.25rem;
-}
-
-.scene-meta {
-  margin: 0 0 14px;
-  color: #cbd5e1;
-  font-size: 0.92rem;
-}
-
-.scene-card p {
-  color: #e2e8f0;
-  margin-top: 0;
-}
-
-.scene-list {
-  margin: 14px 0 0;
-  padding-left: 18px;
-  color: #e2e8f0;
-}
-
-.scene-list li {
-  margin-bottom: 6px;
-}
-
-.scene-link {
-  display: inline-block;
-  margin-top: 4px;
-  padding: 8px 14px;
-  background: #00e5ff;
-  color: #0d1017;
-  text-decoration: none;
-  font-weight: 700;
-  border-radius: 4px;
-}
-
-.scene-link:hover {
-  background: #ff2a85;
-  color: #ffffff;
+a:hover {
+  color: #ffd166;
 }
