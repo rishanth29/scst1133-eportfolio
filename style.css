@@ -1014,3 +1014,17 @@ a:focus-visible {
         transition: none !important;
     }
 }
+.hero {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(16, 11, 32, 0.95),
+            rgba(16, 11, 32, 0.25)
+        ),
+        url("vice-city.jpg") center center / cover no-repeat;
+}
+
+.sun,
+.city-grid {
+    display: none;
+}
