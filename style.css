@@ -39,3 +39,64 @@ img {
 a {
   color: #8a1538;
 }
+.profile-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin-top: 12px;
+}
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 2px solid #e5e7eb;
+  flex-shrink: 0;
+}
+
+.profile-details {
+  flex: 1 1 260px;
+}
+
+.profile-details h3 {
+  margin: 0 0 4px;
+  font-size: 1.35rem;
+}
+
+.profile-role {
+  margin: 0 0 12px;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.profile-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.profile-tags span {
+  background: #f3f4f6;
+  color: #1f2937;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.btn-link {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 8px 14px;
+  background: #8a1538;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.btn-link:hover {
+  opacity: 0.9;
+}
