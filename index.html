@@ -1,18 +1,16 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Rishanth | Data City Portfolio</title>
+    <title>Rishanth Dashreth | SCST1133 E-Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -20,125 +18,228 @@
     <!-- NAVIGATION -->
 
     <header class="navbar">
-        <a href="#home" class="logo">
-            RD<span>.</span>
+
+        <a class="brand" href="#home">
+            RD<span> / VI</span>
         </a>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="#profile">Profile</a>
-            <a href="#journey">Journey</a>
-            <a href="#work">Missions</a>
+            <a href="#journey">Learning Journey</a>
+            <a href="#work">Selected Work</a>
             <a href="#reflections">Reflections</a>
-            <a href="#summary">Summary</a>
-            <a href="#sources">Credits</a>
+            <a href="#summary">Course Summary</a>
+            <a href="#sources">Sources & Credits</a>
         </nav>
 
-        <span class="nav-status">
-            <span class="status-dot"></span>
-            UTM / 2026
-        </span>
     </header>
 
 
-    <!-- CINEMATIC HERO -->
+    <!-- CINEMATIC LANDING PAGE -->
 
     <section class="hero" id="home">
 
-        <div class="sun"></div>
-        <div class="city-grid"></div>
+        <!-- VICE CITY SUNSET BACKGROUND -->
+
+        <svg class="landscape"
+             viewBox="0 0 1440 800"
+             preserveAspectRatio="xMidYMid slice"
+             aria-hidden="true">
+
+            <defs>
+
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                    <stop stop-color="#392058"/>
+                    <stop offset=".48" stop-color="#dc548e"/>
+                    <stop offset="1" stop-color="#ffb47c"/>
+                </linearGradient>
+
+                <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+                    <stop stop-color="#fff1b0"/>
+                    <stop offset="1" stop-color="#ff855e"/>
+                </linearGradient>
+
+                <g id="palm">
+
+                    <path d="M0 350 Q-15 170 15 0"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="15"/>
+
+                    <path fill="currentColor"
+                          d="M15 0
+                          Q-90 -85 -160 5
+                          Q-60 -35 15 0
+                          Q-100 -15 -130 95
+                          Q-45 25 15 0
+                          Q-30 -110 45 -125
+                          Q15 -55 15 0
+                          Q95 -100 165 -25
+                          Q75 -35 15 0
+                          Q145 -25 175 80
+                          Q85 20 15 0
+                          Q65 30 70 125
+                          Q35 45 15 0Z"/>
+
+                </g>
+
+            </defs>
+
+            <rect width="1440"
+                  height="800"
+                  fill="url(#sky)"/>
+
+            <circle cx="1030"
+                    cy="325"
+                    r="205"
+                    fill="url(#sun)"/>
+
+            <!-- CITY SKYLINE -->
+
+            <path fill="#703760"
+                  d="M0 540H70V430H125V540
+                  H180V470H235V540
+                  H300V400H355V540
+                  H430V465H490V540
+                  H560V370H620V540
+                  H690V445H760V540
+                  H825V410H880V540
+                  H940V470H1000V540
+                  H1070V390H1125V540
+                  H1200V450H1270V540
+                  H1340V400H1400V540
+                  H1440V800H0Z"/>
+
+            <path fill="#29152f"
+                  d="M0 610Q400 560 720 625T1440 590V800H0Z"/>
+
+            <!-- PALM TREES -->
+
+            <g color="#211329">
+
+                <use href="#palm"
+                     transform="translate(1300 280) scale(1.4)"/>
+
+                <use href="#palm"
+                     transform="translate(1120 420) scale(.75)"/>
+
+                <use href="#palm"
+                     transform="translate(95 280) scale(1.4)"/>
+
+            </g>
+
+        </svg>
+
+
+        <!-- HERO TEXT -->
 
         <div class="hero-content">
 
             <p class="eyebrow">
-                UNIVERSITI TEKNOLOGI MALAYSIA
+                Faculty of Computing · Universiti Teknologi Malaysia
             </p>
 
-            <div class="hero-badge">
-                SCST1133 — SEASON 01
-            </div>
+            <p class="edition">
+                SCST1133 / 2026
+            </p>
 
             <h1>
-                DATA<br>
-                <span>CITY</span>
+                RISHANTH<br>
+                <span>DASHRETH</span>
             </h1>
 
-            <p class="hero-name">
-                RISHANTH DASHRETH
+            <p class="subtitle">
+                Data Engineering Ecosystem
             </p>
 
-            <p class="hero-description">
-                A journey through the world of data engineering,
-                technology and innovation.
+            <p>
+                My academic e-portfolio.
             </p>
 
-            <div class="hero-buttons">
-                <a href="#profile" class="btn btn-primary">
-                    START EXPLORING &rarr;
+            <div class="actions">
+
+                <a class="btn" href="#profile">
+                    Explore Portfolio →
                 </a>
 
-                <a href="#work" class="btn btn-outline">
-                    VIEW MISSIONS
+                <a class="btn secondary" href="#work">
+                    View Selected Work
                 </a>
+
             </div>
 
         </div>
 
-        <div class="hero-bottom">
-            <span>01 / THE BEGINNING</span>
-            <span>SCROLL TO EXPLORE &darr;</span>
-        </div>
+
+        <!-- ADDITIONAL HERO PICTURE -->
+
+        <figure class="hero-portrait">
+
+            <div class="portrait-frame">
+
+                <span class="portrait-placeholder"
+                      aria-hidden="true">
+                    PROFILE PICTURE
+                </span>
+
+                <img src="rishanth.jpg"
+                     alt="Rishanth Dashreth"
+                     onerror="this.hidden=true">
+
+            </div>
+
+        </figure>
+
+
+        <a class="scroll" href="#profile">
+            SCROLL TO EXPLORE ↓
+        </a>
 
     </section>
 
 
-    <main class="container">
+    <main>
 
-        <!-- PROFILE -->
+        <!-- PROFESSIONAL PROFILE -->
 
-        <section id="profile" class="section">
+        <section id="profile">
 
-            <div class="section-heading">
-                <span class="chapter">CHAPTER 01</span>
-                <h2>MEET THE <span>PLAYER</span></h2>
-                <p>Home and professional profile</p>
-            </div>
+            <p class="eyebrow">
+                Scene 01 / Character & Base
+            </p>
+
+            <h2>
+                Home and Professional <span>Profile</span>
+            </h2>
 
             <div class="profile-grid">
 
-                <article class="profile-card">
+                <article class="card identity">
 
-                    <div class="photo-wrapper">
+                    <img src="rishanth.jpg"
+                         alt="Rishanth Dashreth A/L K.Rajan">
 
-                        <span class="photo-label">
-                            CHARACTER 01
-                        </span>
+                    <div class="card-body">
 
-                        <img src="rishanth.jpg"
-                             alt="Rishanth Dashreth"
-                             class="profile-photo">
-
-                        <div class="photo-caption">
-                            <h3>RISHANTH</h3>
-                            <p>DATA ENGINEERING STUDENT</p>
-                        </div>
-
-                    </div>
-
-                    <div class="profile-details">
-
-                        <h3>Rishanth Dashreth A/L K.Rajan</h3>
-
-                        <p>
-                            Year 1 Student<br>
-                            Faculty of Computing<br>
-                            Universiti Teknologi Malaysia
+                        <p class="eyebrow">
+                            Scene 02 / Identity
                         </p>
 
-                        <a href="https://github.com/rishanth29"
+                        <h3>
+                            Rishanth Dashreth A/L K.Rajan
+                        </h3>
+
+                        <p>
+                            Year 1 · [Your Exact Programme Name at UTM] · UTM
+                        </p>
+
+                        <a class="link"
+                           href="https://github.com/rishanth29"
                            target="_blank"
-                           rel="noopener noreferrer"
-                           class="text-link">
-                            GitHub Profile &nearr;
+                           rel="noopener noreferrer">
+
+                            GitHub Profile ↗
+
                         </a>
 
                     </div>
@@ -146,45 +247,40 @@
                 </article>
 
 
-                <article class="panel">
+                <article class="card card-body">
 
-                    <span class="small-label">
-                        PLAYER INFORMATION
-                    </span>
-
-                    <h3>About Me</h3>
-
-                    <p>
-                        I am exploring the world of data engineering
-                        through SCST1133, developing my understanding
-                        of data systems, pipelines, analysis and
-                        collaborative problem-solving.
+                    <p class="eyebrow">
+                        Scene 03 / Focus & Skillset
                     </p>
 
-                    <div class="info-row">
-                        <span>LOCATION</span>
-                        <strong>Malaysia</strong>
-                    </div>
+                    <h3>
+                        What I Build in SCST1133
+                    </h3>
 
-                    <div class="info-row">
-                        <span>UNIVERSITY</span>
-                        <strong>UTM</strong>
-                    </div>
+                    <p>
+                        I am developing practical skills in data pipelines,
+                        analysis and collaborative problem-solving through
+                        SCST1133 to understand reliable data systems.
+                    </p>
 
-                    <div class="info-row">
-                        <span>COURSE</span>
-                        <strong>SCST1133</strong>
-                    </div>
+                    <ul class="skills">
 
-                    <h4 class="skill-heading">PLAYER ATTRIBUTES</h4>
+                        <li>
+                            <strong>Pipelines</strong> —
+                            Moving and structuring data cleanly
+                        </li>
 
-                    <div class="skill-tags">
-                        <span>Data Pipelines</span>
-                        <span>Data Analysis</span>
-                        <span>Teamwork</span>
-                        <span>Problem Solving</span>
-                        <span>Design Thinking</span>
-                    </div>
+                        <li>
+                            <strong>Analysis</strong> —
+                            Turning raw records into clear findings
+                        </li>
+
+                        <li>
+                            <strong>Teamwork</strong> —
+                            Building and refining work together
+                        </li>
+
+                    </ul>
 
                 </article>
 
@@ -195,74 +291,50 @@
 
         <!-- LEARNING JOURNEY -->
 
-        <section id="journey" class="section">
+        <section id="journey">
 
-            <div class="section-heading">
-                <span class="chapter">CHAPTER 02</span>
-                <h2>THE <span>JOURNEY</span></h2>
-                <p>Exploring the data engineering ecosystem</p>
-            </div>
+            <p class="eyebrow">
+                Chapter 02 / The Journey
+            </p>
 
-            <div class="journey-grid">
+            <h2>
+                Learning <span>Journey</span>
+            </h2>
 
-                <article class="journey-card">
-                    <span class="card-number">01</span>
-                    <span class="card-icon">&#9670;</span>
+            <p>
+                Connect the six learning themes across SCST1133.
+            </p>
+
+            <div class="tiles">
+
+                <article class="card tile">
+                    <small>01</small>
                     <h3>Foundations</h3>
-                    <p>
-                        Understanding the basic principles
-                        of data engineering.
-                    </p>
                 </article>
 
-                <article class="journey-card">
-                    <span class="card-number">02</span>
-                    <span class="card-icon">&#9670;</span>
+                <article class="card tile">
+                    <small>02</small>
                     <h3>Landscape</h3>
-                    <p>
-                        Exploring technologies and career
-                        opportunities within the industry.
-                    </p>
                 </article>
 
-                <article class="journey-card">
-                    <span class="card-number">03</span>
-                    <span class="card-icon">&#9670;</span>
+                <article class="card tile">
+                    <small>03</small>
                     <h3>Ecosystem</h3>
-                    <p>
-                        Understanding how data tools and
-                        platforms work together.
-                    </p>
                 </article>
 
-                <article class="journey-card">
-                    <span class="card-number">04</span>
-                    <span class="card-icon">&#9670;</span>
+                <article class="card tile">
+                    <small>04</small>
                     <h3>Lifecycle</h3>
-                    <p>
-                        Following data from collection
-                        to processing and analysis.
-                    </p>
                 </article>
 
-                <article class="journey-card">
-                    <span class="card-number">05</span>
-                    <span class="card-icon">&#9670;</span>
+                <article class="card tile">
+                    <small>05</small>
                     <h3>Responsibility</h3>
-                    <p>
-                        Exploring data ethics, privacy
-                        and responsible data management.
-                    </p>
                 </article>
 
-                <article class="journey-card">
-                    <span class="card-number">06</span>
-                    <span class="card-icon">&#9670;</span>
+                <article class="card tile">
+                    <small>06</small>
                     <h3>Innovation</h3>
-                    <p>
-                        Discovering new approaches
-                        to solving real-world problems.
-                    </p>
                 </article>
 
             </div>
@@ -270,106 +342,114 @@
         </section>
 
 
-        <!-- SELECTED WORK -->
+        <!-- SELECTED WORK AND EVIDENCE -->
 
-        <section id="work" class="section">
+        <section id="work">
 
-            <div class="section-heading">
-                <span class="chapter">CHAPTER 03</span>
-                <h2>MISSION <span>FILES</span></h2>
-                <p>Selected assignments, projects and evidence</p>
-            </div>
+            <p class="eyebrow">
+                Chapter 03 / Mission Files
+            </p>
 
-            <div class="mission-grid">
+            <h2>
+                Selected Work <span>and Evidence</span>
+            </h2>
 
-                <article class="mission-card">
-                    <div class="mission-cover cover-pink">
-                        <span class="mission-id">MISSION 01</span>
-                        <span class="mission-symbol">DT</span>
+            <div class="tiles">
+
+                <!-- MISSION 01 -->
+
+                <article class="card mission">
+
+                    <div class="cover">DT</div>
+
+                    <div class="card-body">
+
+                        <small>Mission 01</small>
+
+                        <h3>
+                            Design Thinking / Figma Prototype
+                        </h3>
+
+                        <p>Evidence to be added.</p>
+
                     </div>
-                    <div class="mission-content">
-                        <span class="mission-category">DESIGN</span>
-                        <h3>Design Thinking</h3>
-                        <p>
-                            Figma prototype and user-centred
-                            problem-solving activities.
-                        </p>
-                        <span class="mission-status">
-                            Evidence to be added
-                        </span>
-                    </div>
+
                 </article>
 
-                <article class="mission-card">
-                    <div class="mission-cover cover-purple">
-                        <span class="mission-id">MISSION 02</span>
-                        <span class="mission-symbol">IT</span>
+
+                <!-- MISSION 02 -->
+
+                <article class="card mission">
+
+                    <div class="cover">IT</div>
+
+                    <div class="card-body">
+
+                        <small>Mission 02</small>
+
+                        <h3>Industry Talk or Visit</h3>
+
+                        <p>Evidence to be added.</p>
+
                     </div>
-                    <div class="mission-content">
-                        <span class="mission-category">INDUSTRY</span>
-                        <h3>Industry Talk & Visit</h3>
-                        <p>
-                            Insights into real-world technology
-                            and industry practices.
-                        </p>
-                        <span class="mission-status">
-                            Evidence to be added
-                        </span>
-                    </div>
+
                 </article>
 
-                <article class="mission-card">
-                    <div class="mission-cover cover-orange">
-                        <span class="mission-id">MISSION 03</span>
-                        <span class="mission-symbol">DL</span>
+
+                <!-- MISSION 03 -->
+
+                <article class="card mission">
+
+                    <div class="cover">LC</div>
+
+                    <div class="card-body">
+
+                        <small>Mission 03</small>
+
+                        <h3>Lifecycle Video</h3>
+
+                        <p>Evidence to be added.</p>
+
                     </div>
-                    <div class="mission-content">
-                        <span class="mission-category">MULTIMEDIA</span>
-                        <h3>Data Lifecycle Video</h3>
-                        <p>
-                            Exploring the different stages
-                            of the data lifecycle.
-                        </p>
-                        <span class="mission-status">
-                            Evidence to be added
-                        </span>
-                    </div>
+
                 </article>
 
-                <article class="mission-card">
-                    <div class="mission-cover cover-cyan">
-                        <span class="mission-id">MISSION 04</span>
-                        <span class="mission-symbol">DA</span>
-                    </div>
-                    <div class="mission-content">
-                        <span class="mission-category">DATA</span>
+
+                <!-- MISSION 04 -->
+
+                <article class="card mission">
+
+                    <div class="cover">DA</div>
+
+                    <div class="card-body">
+
+                        <small>Mission 04</small>
+
                         <h3>Data Acquisition</h3>
-                        <p>
-                            Collecting, organising and preparing
-                            data for further analysis.
-                        </p>
-                        <span class="mission-status">
-                            Evidence to be added
-                        </span>
+
+                        <p>Evidence to be added.</p>
+
                     </div>
+
                 </article>
 
-                <article class="mission-card">
-                    <div class="mission-cover cover-purple">
-                        <span class="mission-id">MISSION 05</span>
-                        <span class="mission-symbol">PR</span>
+
+                <!-- MISSION 05 -->
+
+                <article class="card mission">
+
+                    <div class="cover">PR</div>
+
+                    <div class="card-body">
+
+                        <small>Mission 05</small>
+
+                        <h3>Presentations</h3>
+
+                        <p>Evidence to be added.</p>
+
                     </div>
-                    <div class="mission-content">
-                        <span class="mission-category">TEAMWORK</span>
-                        <h3>Group Presentation</h3>
-                        <p>
-                            Communicating ideas and presenting
-                            findings collaboratively.
-                        </p>
-                        <span class="mission-status">
-                            Evidence to be added
-                        </span>
-                    </div>
+
                 </article>
 
             </div>
@@ -379,51 +459,23 @@
 
         <!-- REFLECTIONS -->
 
-        <section id="reflections" class="section">
+        <section id="reflections">
 
-            <div class="section-heading">
-                <span class="chapter">CHAPTER 04</span>
-                <h2>PLAYER <span>REFLECTIONS</span></h2>
-                <p>Lessons, challenges and personal development</p>
-            </div>
+            <p class="eyebrow">
+                Chapter 04 / Mission Reports
+            </p>
 
-            <div class="reflection-grid">
+            <h2>
+                Reflection on <span>Artifacts</span>
+            </h2>
 
-                <article class="panel reflection-card">
-                    <span class="small-label">LOG 01</span>
-                    <h3>What I Learned</h3>
-                    <p>
-                        Add your reflection on the knowledge
-                        and skills gained throughout the course.
-                    </p>
-                </article>
+            <div class="card card-body">
 
-                <article class="panel reflection-card">
-                    <span class="small-label">LOG 02</span>
-                    <h3>Challenges Faced</h3>
-                    <p>
-                        Describe the challenges encountered,
-                        decisions made and how you addressed them.
-                    </p>
-                </article>
-
-                <article class="panel reflection-card">
-                    <span class="small-label">LOG 03</span>
-                    <h3>CLO Alignment</h3>
-                    <p>
-                        Explain how your assignments and
-                        activities relate to CLO1, CLO2 and CLO3.
-                    </p>
-                </article>
-
-                <article class="panel reflection-card">
-                    <span class="small-label">LOG 04</span>
-                    <h3>Next Improvements</h3>
-                    <p>
-                        Identify areas for improvement
-                        and your next learning objectives.
-                    </p>
-                </article>
+                <p>
+                    For each artifact, record your contribution and
+                    learning, a challenge or decision, alignment with
+                    CLO1–CLO3, and one improvement for next time.
+                </p>
 
             </div>
 
@@ -432,65 +484,60 @@
 
         <!-- COURSE SUMMARY -->
 
-        <section id="summary" class="section">
+        <section id="summary">
 
-            <div class="section-heading">
-                <span class="chapter">CHAPTER 05</span>
-                <h2>THE NEXT <span>LEVEL</span></h2>
-                <p>Course learning summary</p>
-            </div>
+            <p class="eyebrow">
+                Chapter 05 / Next Level
+            </p>
 
-            <article class="summary-panel">
+            <h2>
+                Course Learning <span>Summary</span>
+            </h2>
 
-                <span class="small-label">SEASON 01 / SUMMARY</span>
-
-                <h3>Every journey begins with a single step.</h3>
+            <div class="card card-body">
 
                 <p>
-                    Add your course summary here. Explain how
-                    SCST1133 has developed your understanding
-                    of data engineering and what you hope
-                    to explore in the future.
+                    Summarise how your understanding of data engineering
+                    changed and what you want to explore next.
                 </p>
 
-                <a href="#work" class="btn btn-outline">
-                    REVIEW MISSIONS &rarr;
-                </a>
-
-            </article>
+            </div>
 
         </section>
 
 
-        <!-- SOURCES -->
+        <!-- SOURCES AND ACKNOWLEDGEMENTS -->
 
-        <section id="sources" class="section">
+        <section id="sources">
 
-            <div class="section-heading">
-                <span class="chapter">CHAPTER 06</span>
-                <h2>THE <span>CREDITS</span></h2>
-                <p>Sources and acknowledgements</p>
-            </div>
+            <p class="eyebrow">
+                Chapter 06 / End Credits
+            </p>
 
-            <article class="panel">
+            <h2>
+                Sources and <span>Acknowledgements</span>
+            </h2>
 
-                <h3>Acknowledgements</h3>
+            <div class="card card-body">
 
-                <ul class="credits-list">
-                    <li>SCST1133 course learning materials</li>
-                    <li>Faculty of Computing, UTM</li>
-                    <li>Google Fonts — Anton and Outfit</li>
-                    <li>GitHub Pages — Website hosting</li>
-                    <li>Visual design inspired by GTA VI</li>
-                    <li>ChatGPT — HTML and CSS design assistance</li>
-                </ul>
-
-                <p class="disclaimer">
-                    This is an independent academic portfolio.
-                    It is not affiliated with Rockstar Games.
+                <p>
+                    Credit external datasets, images, code and templates,
+                    and explain when and how digital or AI tools
+                    supported your work.
                 </p>
 
-            </article>
+                <p>
+                    Design: Vice City-inspired original CSS and SVG
+                    illustration, created with ChatGPT assistance.
+                    Typography: Google Fonts.
+                </p>
+
+                <p>
+                    Independent academic portfolio;
+                    not affiliated with Rockstar Games.
+                </p>
+
+            </div>
 
         </section>
 
@@ -501,17 +548,13 @@
 
     <footer>
 
-        <a href="#home" class="footer-logo">
-            DATA<span>CITY</span>
-        </a>
+        <span>
+            &copy; 2026 Rishanth Dashreth ·
+            SCST1133 Data Engineering Ecosystem
+        </span>
 
-        <p>
-            &copy; 2026 Rishanth Dashreth
-            | SCST1133 Data Engineering Ecosystem
-        </p>
-
-        <a href="#home" class="text-link">
-            BACK TO TOP &uarr;
+        <a href="#home">
+            Back to Top ↑
         </a>
 
     </footer>
